@@ -1,0 +1,179 @@
+.hero-section {
+    height: 100dvh;
+    display: flex;
+}
+
+.left-section {
+    width: 70%;
+    background-image: url('../images/bg1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.right-section {
+    width: 30%;
+    height: 100%;
+    position: relative;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    background-color: rgba(255,255,255,0.4);
+    backdrop-filter: blur(3px);
+    box-sizing: border-box;
+}
+
+.logo-container {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.auth-form {
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.header-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 100px;
+    margin-bottom: 20px;
+}
+
+.header-row .login-link {
+    font-size: 30px;
+    font-weight: bold;
+    color: black;
+    text-decoration: none;
+}
+
+.header-row .login-link:hover {
+    text-decoration: underline;
+}
+
+.header-row .separator {
+    font-size: 30px;
+    font-weight: bold;
+    color: black;
+}
+
+.register-link {
+    font-size: 30px;
+    font-weight: bold;
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+.register-link:hover {
+    color: black;
+    text-decoration: underline;
+}
+
+.auth-form .input-box {
+    margin: 10px 0;
+    width: 100%;
+}
+
+.auth-form input:not([type='submit']) {
+    width: 100%;
+    border: 1px solid rgb(188, 188, 188);
+    padding: 7px 10px;
+    background: transparent;
+    margin-top: 5px;
+    font-size: 14px;
+    border-radius: 0;
+    transition: 0.15s;
+    color: var(--main);
+}
+
+.auth-form input:focus {
+    box-shadow: 0px 0px 4px var(--second);
+}
+
+.auth-form input[type='submit'] {
+    width: 100%;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    border: 1px solid black;
+    border-radius: 0;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.auth-form input[type='submit']:hover {
+    background-color: white;
+    color: black;
+}
+
+.auth-form label {
+    font-size: 13px;
+}
+
+.auth-form .msg {
+    font-size: 13px;
+    text-align: center;
+    margin: 5px 0;
+}
+
+.auth-form a {
+    color: var(--blue);
+}
+
+.auth-form a:hover {
+    text-decoration: underline;
+}
+
+.auth-form small {
+    color: rgb(255, 0, 0);
+}
+
+.auth-form p {
+    color: rgb(255, 0, 0);
+    margin: 10px;
+    padding: 5px;
+    text-align: center;
+    border-radius: 0;
+    font-size: 14px;
+    background-color: rgb(255, 216, 216);
+    width: 100%;
+}
+
+.auth-form .input-box:last-of-type {
+    margin-top: 20px;
+}
+
+@media all and (max-width: 900px) {
+    .hero-section {
+        flex-direction: column;
+    }
+    .left-section, .right-section {
+        width: 100%;
+    }
+    .right-section {
+        padding: 20px;
+        align-items: center;
+        border-left: none;
+        border-top: 2px solid black;
+    }
+    .auth-form {
+        margin-top: 60px;
+        width: 90%;
+    }
+    .header-row .login-link,
+    .header-row .separator,
+    .register-link {
+        font-size: 25px;
+    }
+}

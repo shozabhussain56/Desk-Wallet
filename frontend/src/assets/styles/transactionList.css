@@ -1,0 +1,60 @@
+.t-box {
+    max-width: 750px;
+    margin: 20px auto;
+    background: #ffffff;
+    padding: 18px 22px;
+    border-radius: 16px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.2s;
+}
+
+.t-box:hover {
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+}
+
+.date {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #222;
+}
+
+.t-list {
+    border-top: 1px solid #eee;
+    margin-top: 10px;
+}
+
+.t-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 14px 4px;
+    border-bottom: 1px solid #f0f0f0;
+    text-decoration: none;
+    transition: 0.15s;
+}
+
+.t-row:hover {
+    background: #fafafa;
+    transform: translateX(4px);
+}
+
+.t-row-left p:first-child {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+.t-row-left p:last-child {
+    font-size: 13px;
+    color: #999;
+    margin-top: 3px;
+}
+
+.t-row-right p {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.t-row-right p {
+    color: #000;
+}
